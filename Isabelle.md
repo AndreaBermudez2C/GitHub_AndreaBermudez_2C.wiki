@@ -13,3 +13,5 @@
 |AC New Leaf | Yes |
 |AC Amiibo Party| Yes|
 |AC New Horizons| Yes |
+
+[To know more info about Isabelle click here!](https://animalcrossing.fandom.com/es/wiki/Canela)
