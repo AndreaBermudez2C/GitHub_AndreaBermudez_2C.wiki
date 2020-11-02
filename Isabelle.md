@@ -7,4 +7,4 @@
 
 | Games | Does appear? |
 |-------|-------------:|
-|
+|AC Gamecube| No |
