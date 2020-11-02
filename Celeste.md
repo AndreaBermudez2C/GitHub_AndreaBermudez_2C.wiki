@@ -13,6 +13,6 @@
 |AC New Horizons| Yes |
 
 
-[To know more info about this character click here!](https://animalcrossing.fandom.com/es/wiki/Estela)
+[To know more info about Celeste click here!](https://animalcrossing.fandom.com/es/wiki/Estela)
 
 
