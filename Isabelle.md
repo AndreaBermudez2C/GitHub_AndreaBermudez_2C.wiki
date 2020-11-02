@@ -8,3 +8,8 @@
 | Games | Does appear? |
 |-------|-------------:|
 |AC Gamecube| No |
+|AC Wild World| No |
+|AC LGTT City| No |
+|AC New Leaf | Yes |
+|AC Amiibo Party| Yes|
+|AC New Horizons| Yes |
